@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "cycle_id": 0,
+  "current_state": "A",
+  "current_plan_id": null,
+  "current_execution_id": null,
+  "current_verification_id": null,
+  "last_result": null,
+  "updated_at": null,
+  "notes": "Initial state"
+}

@@ -1,0 +1,14 @@
+{
+  "state_a": {
+    "job_id": "",
+    "name": "orchestratorbot-state-a"
+  },
+  "state_b": {
+    "job_id": "",
+    "name": "orchestratorbot-state-b"
+  },
+  "state_c": {
+    "job_id": "",
+    "name": "orchestratorbot-state-c"
+  }
+}

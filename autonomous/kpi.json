@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "goal": "monthly_profit_tao",
+  "target_value": null,
+  "current_value": null,
+  "period": "monthly",
+  "days_remaining": null,
+  "required_daily_rate": null,
+  "updated_at": null
+}
